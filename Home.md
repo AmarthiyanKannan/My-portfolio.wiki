@@ -1,6 +1,6 @@
 # Heading 1
 
-Here is my text
+IPL Table
 
 | Position | Team            | Matches Played | Wins | Losses | Points |
 |----------|-----------------|----------------|------|--------|--------|
