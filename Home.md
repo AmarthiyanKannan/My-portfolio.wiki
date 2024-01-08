@@ -12,6 +12,8 @@ IPL Table
 
 
 ## Heading 2
+Website
+[Website Link](https://www.iplt20.com/about/contact-us)
 
 
 ### Heading 3
